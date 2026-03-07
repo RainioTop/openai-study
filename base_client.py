@@ -1,4 +1,5 @@
 from openai import OpenAI
+from langchain_openai import OpenAIEmbeddings
 
 """
 client = OpenAI(
@@ -44,7 +45,10 @@ client = OpenAI(
 )
 """
 
+BASE_URL = "https://api.n1n.ai/v1"
+API_KEY = "sk-789abcDEF123ghiJKL456mnoPQR789stuVWX012yz987"
+
 client = OpenAI(
-    api_key="sk-789abcDEF123ghiJKL456mnoPQR789stuVWX012yz987",
-    base_url="https://api.n1n.ai/v1"
+    api_key=API_KEY,
+    base_url=BASE_URL
 )
