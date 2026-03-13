@@ -1,5 +1,6 @@
 from langchain_core.utils import convert_to_secret_str
 from langchain_openai import ChatOpenAI
+from langchain_openai.embeddings import OpenAIEmbeddings
 from openai import OpenAI
 
 """
@@ -57,6 +58,13 @@ client = OpenAI(
 
 def get_langchain_llm(model):
     return ChatOpenAI(
+        api_key=convert_to_secret_str(API_KEY),
+        base_url=BASE_URL,
+        model=model
+    )
+
+def get_langchain_embedding(model):
+    return OpenAIEmbeddings(
         api_key=convert_to_secret_str(API_KEY),
         base_url=BASE_URL,
         model=model

@@ -15,6 +15,12 @@ langchain-community==0.4.1
 # ===================== 文档处理模块 =====================
 # 轻量级模板引擎，用于动态生成 LLM 提示词、输出报告等
 jinja2==3.1.6
+unstructured==0.21.5
+python_magic_bin==0.4.14
+docx2txt==0.9
+msoffcrypto-tool==6.0.0
+openpyxl==3.1.5
+jq==1.11.0
 
 # ===================== 模型/分词辅助模块 =====================
 # HuggingFace 核心库，提供预训练模型加载、分词、推理等能力
@@ -25,3 +31,12 @@ transformers==5.3.0
 chromadb==1.5.2
 # Milvus 向量数据库 Python 客户端，用于大规模向量存储与检索
 pymilvus==2.6.9
+langchain-chroma==1.1.0
+
+# ===================== LlamaIndex 智能索引模块 =====================
+# LlamaIndex 核心库，提供文档索引、问答、推理等能力
+llama-index==0.14.16
+# LlamaIndex 适配 OpenAI-like 模型的扩展
+llama-index-llms-openai-like==0.6.0
+# LlamaIndex 适配 OpenAI-like 嵌入模型的扩展
+llama-index-embeddings-openai-like==0.2.2
